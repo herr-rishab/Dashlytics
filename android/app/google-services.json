@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "338707955657",
+    "project_id": "dashlytics-3b703",
+    "storage_bucket": "dashlytics-3b703.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338707955657:android:cf371b8fe2e3e2c64d3218",
+        "android_client_info": {
+          "package_name": "com.galacticgeeks.dashlytics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_ANDROID_FIREBASE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
